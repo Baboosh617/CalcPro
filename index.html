@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Calculator</title>
+        <style>
+            body {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+                background-color: #f0f0f0;
+                font-family: sans-serif;
+            }
+
+            .calculator {
+                background-color: #333;
+                border-radius: 10px;
+                padding: 20px;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            }
+
+            .display {
+                background-color: #eee;
+                color: #333;
+                font-size: 2.5em;
+                text-align: right;
+                padding: 20px;
+                border-radius: 5px;
+                margin-bottom: 20px;
+                min-height: 50px;
+                word-wrap: break-word;
+            }
+
+            .buttons {
+                display: grid;
+                grid-template-columns: repeat(4, 80px);
+                gap: 10px;
+            }
+
+            button {
+                font-size: 1.5em;
+                padding: 20px;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+                background-color: #555;
+                color: white;
+            }
+
+            button:hover {
+                background-color: #777;
+            }
+
+            .operator {
+                background-color: #f9a826;
+                color: white;
+            }
+
+            .operator:hover {
+                background-color: #fbc554;
+            }
+
+            .clear {
+                background-color: #d9534f;
+                grid-column: span 2;
+            }
+
+            .equals {
+                grid-column: span 2;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="calculator">
+            <div class="display" id="display">0</div>
+            <div class="buttons">
+                <button class="clear" id="clear">Clear</button>
+                <button class="operator" id="divide">/</button>
+
+                <button class="number" id="seven">7</button>
+                <button class="number" id="eight">8</button>
+                <button class="number" id="nine">9</button>
+                <button class="operator" id="multiply">*</button>
+
+                <button class="number" id="four">4</button>
+                <button class="number" id="five">5</button>
+                <button class="number" id="six">6</button>
+                <button class="operator" id="subtract">-</button>
+
+                <button class="number" id="one">1</button>
+                <button class="number" id="two">2</button>
+                <button class="number" id="three">3</button>
+                <button class="operator" id="add">+</button>
+
+                <button class="number" id="zero">0</button>
+                <button class="number" id="decimal">.</button>
+                <button class="equals operator" id="equals">=</button>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
